@@ -42,6 +42,7 @@ $FIELD_MAPS = [
         'email'          => 'Email',
         'phone'          => 'Phone',
         'student_name'   => 'Student Name',
+        'current_school' => 'Current School',
         'grade'          => 'Grade',
         'preferred_date' => 'Preferred Date',
         'preferred_time' => 'Preferred Time',
